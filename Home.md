@@ -26,3 +26,23 @@ Components Used :
 *  TCP 80 (HTTP)
 *  TCP 443 (HTTPS)
 *  TCP 8096 (Jellyfin default port)
+
+ 
+** Launch and connect via SSH:
+    `ssh -i your-key.pem ubuntu@your-ec2-public-ip`
+
+**3. Install Jellyfin**
+
+`sudo apt update && sudo apt upgrade -y`
+
+`curl -s https://repo.jellyfin.org/install-debuntu.sh | sudo bash`
+
+`sudo apt update`
+`sudo apt install -y jellyfin`
+`sudo systemctl enable --now jellyfin`
+
+
+![image](https://github.com/user-attachments/assets/6b32edf8-0250-4f31-8c9d-e9a171c33b9c)
+
+
+**Allow Firewall (if enabled)**  ` sudo ufw allow 8096/tcp`
