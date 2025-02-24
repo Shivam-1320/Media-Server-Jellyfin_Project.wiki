@@ -2,8 +2,8 @@
 
 **1. Project Overview**
 
-  Objective: Set up a secure, globally accessible Jellyfin media streaming server.
-  Components Used:
+ ##  Objective: Set up a secure, globally accessible Jellyfin media streaming server.
+##   Components Used:
 
   1. *   Cloud: AWS EC2 (Ubuntu/Linux instance) 
   1. *   Media Server: Jellyfin  
