@@ -14,13 +14,15 @@
 
 **2. AWS EC2 Instance Setup**
 
-Step 1: Create an EC2 Instance
-Log in to AWS Console → EC2 → Launch Instance.
-Choose Ubuntu 22.04 LTS (or your preferred OS).
-Select an instance type (e.g., t2.medium for better performance).
-Configure security group:
-Allow:
-TCP 22 (SSH)
-TCP 80 (HTTP)
-TCP 443 (HTTPS)
-TCP 8096 (Jellyfin default port)
+ Step 1: Create an EC2 Instance
+ Log in to AWS Console → EC2 → Launch Instance.
+ Choose Ubuntu 22.04 LTS (or your preferred OS).
+ Select an instance type (t2.medium for better performance).
+
+ Configure security group:
+ Allow:
+
+ TCP 22 (SSH)
+ TCP 80 (HTTP)
+ TCP 443 (HTTPS)
+ TCP 8096 (Jellyfin default port)
