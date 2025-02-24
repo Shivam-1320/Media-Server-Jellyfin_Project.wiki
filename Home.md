@@ -42,7 +42,23 @@ Components Used :
 `sudo systemctl enable --now jellyfin`
 
 
+
+
+
+
 ![image](https://github.com/user-attachments/assets/6b32edf8-0250-4f31-8c9d-e9a171c33b9c)
 
 
+ >  If you are using another os this is the official website for download jellyfin > [Download JellyFin](https://jellyfin.org/downloads/linux)
+
+
+`sudo systemctl status jellyfin`
+
+
+> Open Jellyfin at:   http://your-ec2-public-ip:8096
+
 **Allow Firewall (if enabled)**  ` sudo ufw allow 8096/tcp`
+
+
+
+
