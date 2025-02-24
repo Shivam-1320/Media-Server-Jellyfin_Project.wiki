@@ -5,12 +5,12 @@
   Objective: Set up a secure, globally accessible Jellyfin media streaming server.
   Components Used:
 
-  Cloud: AWS EC2 (Ubuntu/Linux instance) 
-  Media Server: Jellyfin  
-  Reverse Proxy: Nginx
-  Domain: Hostinger
-  SSL: Certbot (Let’s Encrypt)
-  
+  1. * 1. Cloud: AWS EC2 (Ubuntu/Linux instance) 
+1. * 1.   Media Server: Jellyfin  
+1. * 1.   Reverse Proxy: Nginx
+1. * 1.   Domain: Hostinger
+1. * 1.   SSL: Certbot (Let’s Encrypt)
+1. * 1.   
 
 **2. AWS EC2 Instance Setup**
 
