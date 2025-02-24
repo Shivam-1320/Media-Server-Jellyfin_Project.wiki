@@ -20,9 +20,9 @@
  Select an instance type (t2.medium for better performance).
 
  Configure security group:
- Allow:
+ **Allow:**
 
- TCP 22 (SSH)
- TCP 80 (HTTP)
- TCP 443 (HTTPS)
- TCP 8096 (Jellyfin default port)
+*  TCP 22 (SSH)
+*  TCP 80 (HTTP)
+*  TCP 443 (HTTPS)
+*  TCP 8096 (Jellyfin default port)
