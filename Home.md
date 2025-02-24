@@ -2,8 +2,10 @@
 
 **1. Project Overview**
 
- ##  Objective: Set up a secure, globally accessible Jellyfin media streaming server.
-##   Components Used:
+## ##  ##  Objective: Set up a secure, globally accessible Jellyfin media streaming server.
+## ## ##   Components Used:
+***
+
 
   1. *   Cloud: AWS EC2 (Ubuntu/Linux instance) 
   1. *   Media Server: Jellyfin  
@@ -12,6 +14,7 @@
   1. *   SSL: Certbot (Let’s Encrypt)  
 
 **2. AWS EC2 Instance Setup**
+     Objective: Set up a secure, globally accessible Jellyfin media streaming server.
 
  Step 1: Create an EC2 Instance
  Log in to AWS Console → EC2 → Launch Instance.
