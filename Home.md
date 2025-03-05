@@ -183,6 +183,10 @@ Test the domain resolution:  `nslookup yourdomain.com`
 
 ![image](https://github.com/user-attachments/assets/d3a82f67-b4d6-4215-9bca-57435430fb88)
 
+Download config > [Nginx HTTPS Config](https://github.com/Shivam-1320/Media-Server-Jellyfin_Project/blob/main/Jellyfin.config)
+
+> Chnage your domain name insdie the config file
+
 
 
 
