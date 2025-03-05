@@ -64,6 +64,9 @@ Components Used :
 After complete installation and run service successfully you can > Open Jellyfin at:   http://your-ec2-public-ip:8096
 
 
+![image](https://github.com/user-attachments/assets/ea48632f-262d-4d3b-86ef-85e7593e710c)
+
+
 
 **4. Configure Nginx as a Reverse Proxy**
 
@@ -76,7 +79,33 @@ After complete installation and run service successfully you can > Open Jellyfin
 2: Configure Nginx for Jellyfin
 
 
-`sudo nano /etc/nginx/sites-available/jellyfin`
+   > Create a new Nginx config at `sudo nano /etc/nginx/sites-available/jellyfin`
+
+
+***
+
+ 
+  server { 
+  
+     listen 80;
+     server_name yourdomain.com;
+     location / {
+        proxy_pass http://localhost:8096;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+}
+
+
+***
+
+
+**Chnage the domain with your own domain na**me
+
+
+
 
 
 
