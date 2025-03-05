@@ -66,6 +66,11 @@ After complete installation and run service successfully you can > Open Jellyfin
 
 ![image](https://github.com/user-attachments/assets/ea48632f-262d-4d3b-86ef-85e7593e710c)
 
+Complete the initial setup (create an admin user, add media libraries).
+***
+
+
+
 
 
 **4. Configure Nginx as a Reverse Proxy**
@@ -76,7 +81,7 @@ After complete installation and run service successfully you can > Open Jellyfin
 
   `sudo apt install nginx -y`
 
-2: Configure Nginx for Jellyfin
+2:  Install & Configure Nginx as a Reverse Proxy
 
 
    > Create a new Nginx config at `sudo nano /etc/nginx/sites-available/jellyfin`
@@ -100,9 +105,10 @@ After complete installation and run service successfully you can > Open Jellyfin
 
 
 ***
+![image](https://github.com/user-attachments/assets/fb56df85-86b1-413c-a23f-3a181a2ebd0e)
 
 
-**Chnage the domain with your own domain na**me
+**Chnage the domain with your own domain name
 
 
 
