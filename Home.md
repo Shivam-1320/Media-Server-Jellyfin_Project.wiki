@@ -115,13 +115,66 @@ Complete the initial setup (create an admin user, add media libraries).
 
 
 
-** Enable the Config & Restart Nginx**
+ ** Enable the Config & Restart Nginx**
 
 `sudo ln -s /etc/nginx/sites-available/jellyfin /etc/nginx/sites-enabled/`
 
  > Syntax check your configuration `sudo nginx -t`
 
 `sudo systemctl restart nginx`
+
+
+> Allow firewall if enabled `sudo ufw allow 'Nginx Full'`
+
+
+## Step 4: Set Up a Custom Domain
+
+1 Go to your External DNS Provider (GoDaddy, Namecheap, etc.) IN my case **hostinger**.
+
+  > Add an A Record for yourdomain.com pointing to your EC2 instance's public IP.
+
+
+![image](https://github.com/user-attachments/assets/ba37d285-a2ac-4204-96ed-f4fd3fc48634)
+
+Test the domain resolution:  `nslookup yourdomain.com`
+
+> If it resolves to your EC2 IP, it's working.
+
+
+![image](https://github.com/user-attachments/assets/f40b88a7-0766-40af-8917-8671dc6ca77d)
+
+
+##  Step 5: Enable HTTPS with Let's Encrypt (Certbot)
+
+   `sudo apt install -y certbot python3-certbot-nginx`
+
+  ` sudo certbot --nginx -d yourdomain.com`   
+
+   > Change with your original domain name
+
+   Enter your email address which used for urgent renewal and security notices the ...Y Y Y 
+***
+
+**  Renew Certificates Automatically**
+
+   ` sudo crontab -e`
+
+  Add the following line  >  `0 0 * * * certbot renew --quiet`
+
+
+   > This renews the certificate every day at midnight.
+
+## Step 6: Test & Secure the Setup
+
+
+ Restart Everything & Check Status
+
+`sudo systemctl restart jellyfin nginx`
+`sudo systemctl status jellyfin nginx`
+
+
+
+
 
 
 
