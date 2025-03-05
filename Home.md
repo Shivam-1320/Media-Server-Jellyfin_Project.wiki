@@ -141,7 +141,8 @@ Test the domain resolution:  `nslookup yourdomain.com`
 > If it resolves to your EC2 IP, it's working.
 
 
-![image](https://github.com/user-attachments/assets/f40b88a7-0766-40af-8917-8671dc6ca77d)
+![image](https://github.com/user-attachments/assets/bec6f912-cb26-4685-b36f-0b2b51e5f02e)
+
 
 
 ##  Step 5: Enable HTTPS with Let's Encrypt (Certbot)
