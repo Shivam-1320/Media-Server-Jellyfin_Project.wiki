@@ -84,7 +84,7 @@ Complete the initial setup (create an admin user, add media libraries).
 2:  **Configure Nginx as a Reverse Proxy**
 
 
-   > Create a new Nginx config at `sudo nano /etc/nginx/sites-available/jellyfin`
+   > Create a new Nginx config at `sudo vim /etc/nginx/sites-available/jellyfin`
 
 
 ***
@@ -110,6 +110,18 @@ Complete the initial setup (create an admin user, add media libraries).
 
 **Chnage the domain with your own domain name**
 
+
+***
+
+
+
+** Enable the Config & Restart Nginx**
+
+`sudo ln -s /etc/nginx/sites-available/jellyfin /etc/nginx/sites-enabled/`
+
+ > Syntax check your configuration `sudo nginx -t`
+
+`sudo systemctl restart nginx`
 
 
 
