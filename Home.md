@@ -173,6 +173,19 @@ Test the domain resolution:  `nslookup yourdomain.com`
 `sudo systemctl status jellyfin nginx`
 
 
+##  7: Modify Nginx for HTTPS
+
+
+  `sudo systemctl stop nginx `
+
+ `sudo vim /etc/nginx/sites-available/jellyfin`
+
+
+![image](https://github.com/user-attachments/assets/d3a82f67-b4d6-4215-9bca-57435430fb88)
+
+
+
+
 
 
 
