@@ -73,7 +73,7 @@ Complete the initial setup (create an admin user, add media libraries).
 
 
 
-**4. Configure Nginx as a Reverse Proxy**
+**4. Install & Configure Nginx as a Reverse Proxy**
 
    1: Install Nginx
 
@@ -81,7 +81,7 @@ Complete the initial setup (create an admin user, add media libraries).
 
   `sudo apt install nginx -y`
 
-2:  **Install & Configure Nginx as a Reverse Proxy**
+2:  **Configure Nginx as a Reverse Proxy**
 
 
    > Create a new Nginx config at `sudo nano /etc/nginx/sites-available/jellyfin`
